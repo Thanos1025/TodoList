@@ -1,0 +1,16 @@
+.list{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    /* border: 1px solid black; */
+}
+
+.list-name{
+    display: flex;
+}
+
+.buttons{
+    width: 12%;
+    display: flex;
+    justify-content: space-between;
+}
